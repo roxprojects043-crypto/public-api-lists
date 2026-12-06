@@ -1218,4 +1218,4 @@
 |                      [Weatherbit](https://www.weatherbit.io/api)                       | Weather                                                                                                                        | `apiKey` |  Yes  | Unknown |
 | [World Time & Weather](https://worldtimeweather.com/api.html) | Local time, UTC offset, DST rules, current weather and climate normals for 400 cities | No | Yes | Yes |
 
-**[⬆ Back to Index](#index)*
+**[⬆ Back to Index](#index)**
